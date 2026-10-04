@@ -48,6 +48,8 @@ Maßgeblich ist immer die Lizenzangabe im jeweiligen Repository (`LICENSE` für 
 
 Inhalte Dritter sind als solche gekennzeichnet und unterliegen dem Urheberrecht des jeweiligen Urhebers.
 
+Verwendete Fremdbestandteile auf der Startseite: Icons aus [Lucide](https://lucide.dev) (ISC-Lizenz, © Lucide Contributors); Schrift [Inter](https://rsms.me/inter/) (SIL Open Font License 1.1).
+
 ---
 
 ## Datenschutz
@@ -73,5 +75,3 @@ Einige Tools bieten eine optionale Aussprache-Funktion, bei der einzelne Wörter
 ## Streitbeilegung
 
 Wir sind nicht verpflichtet und nicht bereit, an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
-
-Hinweis auf die EU-Online-Streitbeilegungsplattform gemäß Art. 14 Abs. 1 ODR-VO: <https://ec.europa.eu/consumers/odr/>
