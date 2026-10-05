@@ -9,7 +9,7 @@ Emsdettener Straße 10\
 
 ## Kontakt
 
-E-Mail: d-3876@posteo.de 
+E-Mail: r-5182@florianloyns.com 
 
 ## Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
 
