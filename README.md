@@ -54,6 +54,10 @@ Verwendete Fremdbestandteile auf der Startseite: Icons aus [Lucide](https://luci
 
 ## Datenschutz
 
+### Verantwortlicher
+
+Verantwortlich für die Datenverarbeitung auf diesen Seiten ist Florian Loyns (Anschrift und E-Mail siehe oben).
+
 ### Verarbeitung im Browser
 
 Die hier verlinkten Tools verarbeiten Eingaben der Nutzer:innen (Antworten, Namen, Texte, Einstellungen) ausschließlich lokal im Browser. Es werden keine Cookies zu Tracking-Zwecken gesetzt, keine Analyse- oder Tracking-Tools eingesetzt und keine Eingaben an Server der Tool-Betreiber übertragen.
@@ -66,12 +70,22 @@ Einige Tools speichern Lernfortschritt, Highscores, Filtereinstellungen, Bewertu
 
 Die Seiten werden über GitHub Pages (GitHub Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, USA) ausgeliefert. Beim Aufruf können technisch bedingt Daten (z. B. IP-Adresse, Browsertyp, Zeitpunkt des Zugriffs) in Server-Logs von GitHub verarbeitet werden. Auf Umfang und Verwendung dieser Logs hat der Anbieter dieser Inhalte keinen Einfluss. Einzelheiten finden sich in der Datenschutzerklärung von GitHub: <https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement>
 
+Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Das berechtigte Interesse liegt in einer sicheren und stabilen Bereitstellung der Seiten. GitHub hat seinen Sitz in den USA und ist nach dem EU-U.S. Data Privacy Framework zertifiziert; die Übermittlung stützt sich auf den Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO).
+
 ### Sprachausgabe (Aussprache-Funktion)
 
 Einige Tools bieten eine optionale Aussprache-Funktion, bei der einzelne Wörter über die System-Sprachausgabe (Web Speech API) vorgelesen werden. Bei aktivierter Aussprache wird der angezeigte Text vom Browser an die System-Sprachausgabe übergeben — auf manchen Geräten ist das ein Cloud-Service des jeweiligen Betriebssystem-Herstellers (z. B. Apple, Google, Microsoft). Der Anbieter dieser Inhalte hat darauf keinen Einfluss. Die Funktion lässt sich in den Einstellungen der jeweiligen App jederzeit deaktivieren.
+
+### Ihre Rechte
+
+Sie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch gegen eine Verarbeitung nach Art. 6 Abs. 1 lit. f DSGVO (Art. 21). Eine formlose E-Mail an die oben genannte Adresse genügt. Da diese Seiten selbst keine personenbezogenen Daten speichern, betreffen solche Anfragen in der Regel die Server-Logs von GitHub.
+
+Außerdem können Sie sich bei einer Datenschutz-Aufsichtsbehörde beschweren (Art. 77 DSGVO), zum Beispiel bei der Landesbeauftragten für Datenschutz und Informationsfreiheit Nordrhein-Westfalen, Kavalleriestraße 2–4, 40213 Düsseldorf.
+
+Stand: Dezember 2026
 
 ---
 
 ## Streitbeilegung
 
-Wir sind nicht verpflichtet und nicht bereit, an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
+Der Anbieter dieser Inhalte ist nicht verpflichtet und nicht bereit, an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
